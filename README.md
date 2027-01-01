@@ -96,4 +96,4 @@ This project was developed as a data analysis and visualization portfolio projec
 
 ---
 
-For questions or professional connections, feel free to connect with me on [LinkedIn](https://www.linkedin.com/).
+For questions or professional connections, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/sam13yee/).
