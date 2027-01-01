@@ -1,68 +1,99 @@
 # Spotify Dataset Analysis & Visualization with Power BI
 
-An exploratory data analysis and business intelligence project using a Spotify dataset to examine music attributes, track popularity, and patterns across artists and tracks. The project presents the analysis through interactive Power BI reports and supporting visual exports.
+An interactive business intelligence project exploring Spotify track data through Microsoft Power BI. The dashboard brings together high-level dataset metrics, track popularity, genre comparisons, audio characteristics, and influencer analysis in a multi-page report.
 
 ## Dashboard Preview
 
-### Overview
+### 1. Overview — Spotify Dataset Analytics
+
 ![Spotify Power BI Dashboard Overview](SpotifyPowerBI_Overview.png)
 
-### Key Influencers
+The overview page summarizes the dataset and provides filters for genre, artist, explicit content, and popularity. It includes KPI cards, popular-track rankings, genre popularity comparisons, audio-feature summaries, and popularity distribution.
+
+### 2. Audio Features & Popularity Analysis
+
+![Spotify Power BI Additional Analysis](SpotifyPowerBI_Extra.png)
+
+This page explores:
+- The relationship between danceability and track popularity.
+- The relationship between energy and valence.
+- Explicit versus non-explicit track distribution.
+- Popular tracks within different genres.
+- Interactive genre and artist filtering.
+
+### 3. Key Influencers
+
 ![Spotify Power BI Key Influencers](SpotifyPowerBI_KeyInfluenzers.png)
 
-### Additional Analysis
-![Spotify Power BI Additional Dashboard](SpotifyPowerBI_Extra.png)
+The Key Influencers visual explores which track attributes—particularly track genre—are associated with higher average popularity in the dataset. These are observational patterns and should not be interpreted as causal effects.
+
+## Dashboard Highlights
+
+The dashboard currently displays the following headline metrics:
+
+| Metric | Dashboard value |
+|---|---:|
+| Artists | 31.428K |
+| Tracks | 89.74K |
+| Genres | 113 |
+| Albums | 46.151K |
+| Average track popularity | 33.20 |
+| Average danceability | 0.56 |
+| Average energy | 0.63 |
+| Average valence | 0.47 |
+
+*Values reflect the dashboard overview with its default filter selections. Results may change when report filters are applied.*
 
 ## Project Objectives
 
-- Explore the Spotify dataset and understand the distribution of track-level attributes.
-- Examine relationships between music characteristics and track popularity.
-- Identify artists, tracks, and attributes that stand out in the dataset.
-- Translate exploratory findings into visual insights through a Power BI dashboard.
+- Explore the structure and characteristics of a Spotify track dataset.
+- Compare track popularity across music genres.
+- Examine how audio features such as danceability, energy, and valence vary across tracks.
+- Explore relationships between track characteristics and popularity.
+- Present findings in an interactive, multi-page business intelligence report.
 
 ## Tools & Technologies
 
-- **Microsoft Power BI** — dashboard development and data visualization
-- **Power Query** — data loading and preparation
-- **DAX** — measures and calculations used in the report
-- **CSV** — source dataset format
+- **Microsoft Power BI Desktop** — report development and interactive data visualization.
+- **Power BI visuals** — KPI cards, tables, bar charts, histograms, scatter plots, donut charts, slicers, and Key Influencers.
+- **CSV** — source dataset.
 
 ## Repository Contents
 
 | File | Description |
 |---|---|
-| `BDM_GroupProject_dashboard_UTF8.pbix` | Editable Power BI report |
-| `PowerBI_dashboards.pdf` | PDF export of the dashboard pages |
-| `Spotify_dataset_utf8.csv` | Dataset used in the project |
-| `SpotifyPowerBI_Overview.png` | Dashboard overview image |
-| `SpotifyPowerBI_KeyInfluenzers.png` | Key Influencers analysis image |
-| `SpotifyPowerBI_Extra.png` | Additional dashboard visual |
+| `BDM_GroupProject_dashboard_UTF8.pbix` | Editable Power BI Desktop report |
+| `PowerBI_dashboards.pdf` | Static PDF export of the dashboard |
+| `Spotify_dataset_utf8.csv` | Dataset used by the report |
+| `SpotifyPowerBI_Overview.png` | Overview page screenshot |
+| `SpotifyPowerBI_Extra.png` | Audio features and popularity analysis screenshot |
+| `SpotifyPowerBI_KeyInfluenzers.png` | Key Influencers page screenshot |
 
 ## How to View the Project
 
-**View the dashboard:** Open [PowerBI_dashboards.pdf](PowerBI_dashboards.pdf) to review the report pages without Power BI.
+1. **Preview the report:** Open [PowerBI_dashboards.pdf](PowerBI_dashboards.pdf) to view the dashboard pages without installing Power BI.
+2. **Explore interactively:** Download `BDM_GroupProject_dashboard_UTF8.pbix` and open it with [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+3. **Inspect the source data:** Download `Spotify_dataset_utf8.csv` from this repository.
 
-**Explore the report:** Download `BDM_GroupProject_dashboard_UTF8.pbix` and open it using [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
-
-**Explore the data:** Download `Spotify_dataset_utf8.csv` to inspect the source data.
-
-> Note: The PBIX file is an editable Power BI Desktop report, not a browser-based interactive dashboard. Viewing and interacting with the report requires Power BI Desktop. The PDF and screenshots provide static previews.
+> **Note:** The PBIX file is a Power BI Desktop report, not a browser-based interactive dashboard. To use slicers and interact with the report, open it in Power BI Desktop. The PDF and PNG files are static previews.
 
 ## Skills Demonstrated
 
 - Exploratory data analysis
-- Data preparation and transformation
-- Business intelligence reporting
-- Data visualization and dashboard design
-- Analytical storytelling
+- Business intelligence and dashboard development
+- Data visualization and visual storytelling
+- KPI reporting and comparative analysis
+- Interactive report design and filtering
+- Exploratory analysis of music popularity and audio features
 
 ## Dataset & Attribution
 
-Dataset: Spotify dataset included in this repository. Please refer to the dataset's original source and license/terms before redistributing or reusing it.
+The source CSV is included in this repository for project reproducibility. Please check the original dataset source, license, and redistribution terms before reusing or distributing the data.
 
 ## Project Context
 
-This repository documents a data analysis and visualization project developed using Microsoft Power BI. The dashboard and analysis are intended for learning and portfolio demonstration.
+This project was developed as a data analysis and visualization portfolio project using Microsoft Power BI. It demonstrates how a large track-level dataset can be explored and communicated through a structured, interactive dashboard.
 
 ---
-If you find this project useful, feel free to explore the repository and connect with me on [LinkedIn](https://www.linkedin.com/).
+
+For questions or professional connections, feel free to connect with me on [LinkedIn](https://www.linkedin.com/).
